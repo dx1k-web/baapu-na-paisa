@@ -2,13 +2,13 @@
   "id": "./",
   "name": "Baapu na paisa",
   "short_name": "Baapu na paisa",
-  "description": "Offline personal money tracker with a red and blue comic-inspired theme",
+  "description": "Offline personal money tracker with Online and Cash wallets",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#080f20",
-  "theme_color": "#b5122b",
+  "background_color": "#000000",
+  "theme_color": "#000000",
   "lang": "en",
   "icons": [
     {
