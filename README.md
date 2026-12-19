@@ -1,7 +1,5 @@
 🕸️ Baapu na paisa
 
-💰 Your Money. Your Rules.
-
 A personal, offline-first money management app designed to track two separate money accounts in one place.
 
 Built with a Spider-Man-inspired red and blue theme, simple interface, and mobile-first experience.
